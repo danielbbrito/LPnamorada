@@ -1,0 +1,153 @@
+/* Hallmark · shape: question-led, her feed's question as the hero, the paper switching between ipê yellow and leaf green · genre: editorial · theme: custom · job: book · idea: "The page talks like her posts: a small sans lead-in over her serif set huge on ipê yellow, every claim answered in plain words." · vibe: "ipê amarelo, calm, direct, warm, Goiânia"
+ * paper: oklch(96.2% 0.074 105) · accent: oklch(42% 0.11 152) · display: Gloock · body: Figtree · outlier: Allura (wordmark only) · hero: Settled split, her portrait full-height on the right half bleeding off the edge and fading into the yellow on its left and top (the client's reference site), the question split like her post on the left, the lead-in small in Figtree over "sentindo?" at poster scale in Gloock, her name in Allura signing the sentence, both with the action under it · nav: logo left (arch monogram "ac" in Gloock, her name in Allura over "Psicóloga"), one quiet text action right, no rule · footer: a mast, the arch monogram beside her name in script over three short columns and the crisis line · imagery: one portrait slot (client's photo to come), type stand-in · signature: "O que você anda sentindo?", the last word at poster scale under its small sans lead-in, the typography of her own post
+ * axes: light/high-contrast-serif/chromatic-green · posture: committed (yellow paper carries the page, leaf green the second field) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, the TCC section was a stock step list; owner cut it, the section is now her question and its one-line answer */
+/* Hallmark · hero-review: fix · 5 findings · 4 resolved (type split like her post, lede answers the question, phone poster fills, empty upper right taken by the word) · 1 open on the owner (WhatsApp number) */
+/* Hallmark · finish-review: subagent · fix · 7 findings · 7 resolved (accordion opened into visible answers, sessions well merged into them, TCC led by "o que muda?", heads rewritten as her questions, green band head now a lead-in, slot stand-in a question mark not her name, close falls back to Instagram until the WhatsApp number exists) · gap: none */
+/* Hallmark · waive 81 · the hero retrato slot holds a Gloock question mark on leaf green until her portrait arrives (site.foto) · the client is sending her own photo and a stranger's face from the library would pose as the psychologist */
+/* Hallmark · waive 78 · the questions band opens with a 25px Figtree lead-in over 48px-plus Gloock questions · the split of her own post, asked for by the finish review so heads stop competing with their questions */
+/* Hallmark · answered F4 · one button recipe, inverted on the leaf-green close band where the ink fill would vanish into the field */
+@import url("./tokens.css");
+@import url("./base.css");
+
+/* chrome */
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+
+.nav { position: relative; z-index: var(--z-raised); display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 80px; }
+.logo { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-ink); text-decoration: none; }
+.logo__mark { width: 44px; height: 55px; flex-shrink: 0; }
+.monograma__arco { fill: var(--color-ink); transition: fill var(--dur-short) var(--ease-out); }
+.monograma__letras { fill: var(--color-paper); }
+.logo:hover .monograma__arco { fill: var(--color-accent); }
+.logo:active .logo__mark { transform: translateY(1px); }
+.logo__type { display: grid; line-height: 1; }
+.logo__name { font-family: var(--font-outlier); font-size: 2.375rem; line-height: 1; white-space: nowrap; }
+.logo__role { margin-top: var(--space-2xs); padding-left: var(--space-2xs); font-size: var(--text-sm); font-weight: 600; line-height: 1.2; color: var(--color-ink-2); }
+.nav__action { font-weight: 600; color: var(--color-ink); white-space: nowrap; text-decoration-color: var(--color-rule); transition: text-decoration-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.nav__action:hover { color: var(--color-accent); text-decoration-color: currentColor; }
+.nav__action:active { color: var(--color-ink-2); }
+
+/* controls */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border: 1px solid var(--color-ink); border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper); font: 600 var(--text-md)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-accent); border-color: var(--color-accent); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--on-field { background: var(--color-on-field); border-color: var(--color-on-field); color: var(--color-field); }
+.btn--on-field:hover { background: var(--color-paper-3); border-color: var(--color-paper-3); }
+.btn--on-field:focus-visible { outline-color: var(--color-focus-on-field); }
+
+.fill { padding: 0 0.25em; border: 1px dashed color-mix(in oklch, var(--color-muted) 70%, transparent); border-radius: 3px; color: var(--color-muted); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* type roles */
+
+/* hero */
+.hero { position: relative; isolation: isolate; margin-top: -80px; }
+.hero__inner { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-content: center; min-height: min(100svh, 980px); padding-block: calc(80px + var(--space-xl)) var(--space-2xl); }
+.hero__text { grid-column: 1 / span 6; display: grid; row-gap: var(--space-2xl); }
+.hero__title { display: grid; gap: var(--space-sm); font-weight: 400; color: var(--color-ink); }
+.hero__pre { font-family: var(--font-body); font-size: clamp(1.5rem, 1.4vw + 1rem, 2.5rem); line-height: 1.2; letter-spacing: -0.01em; }
+.hero__word { font-family: var(--font-display); font-size: clamp(4.25rem, 8.5vw + 0.5rem, 9.5rem); line-height: 0.92; letter-spacing: -0.035em; margin-left: -0.04em; }
+.hero__foot { display: grid; justify-items: start; gap: var(--space-lg); }
+/* the portrait bleeds off the right edge and melts into the yellow on its left and top, as on the site she pointed to */
+.hero__photo { position: absolute; top: 0; right: 0; bottom: 0; left: 48%; z-index: 0; margin: 0; background: var(--color-field); color: var(--color-on-field); display: grid; place-items: center; }
+.hero__photo:has(> img) { background: transparent; }
+.hero__photo:has(> img) + .hero__fade { background: linear-gradient(to bottom, var(--color-paper) 0%, transparent 22%); }
+.hero__photo > img { inset: 0 0 0 auto; width: auto; height: 100%; max-width: none; aspect-ratio: 1024 / 1535; object-position: 50% 0%; -webkit-mask-image: linear-gradient(to right, transparent 0%, var(--color-ink) 38%); mask-image: linear-gradient(to right, transparent 0%, var(--color-ink) 38%); }
+.hero__fade { position: absolute; top: 0; right: 0; bottom: 0; left: 48%; z-index: 1; pointer-events: none; background: linear-gradient(to right, var(--color-paper) 0%, transparent 42%), linear-gradient(to bottom, var(--color-paper) 0%, transparent 22%); }
+.hero__name { display: block; margin-bottom: var(--space-sm); font-family: var(--font-outlier); font-size: clamp(3rem, 2.8vw + 1.25rem, 4.75rem); line-height: 1.1; color: var(--color-ink); white-space: nowrap; }
+.hero__lede { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 30ch; }
+
+/* bands */
+.band { margin-top: var(--section-gap); }
+.band--field { padding-block: var(--section-gap-s); background: var(--color-field); color: var(--color-on-field); }
+.band--field :focus-visible { outline-color: var(--color-focus-on-field); }
+.band--well { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+.hero + .band { margin-top: 0; }
+
+/* the questions people bring */
+.questions { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); margin: var(--space-3xl) 0 0; padding: 0; list-style: none; }
+.question { grid-column: 1 / span 8; display: grid; gap: var(--space-sm); }
+.question:nth-child(even) { grid-column: 5 / span 8; }
+.question__q { font-family: var(--font-display); font-size: clamp(2rem, 2.6vw + 1rem, 3.5rem); line-height: 1.04; letter-spacing: var(--tracking-display); color: var(--color-on-field); text-wrap: balance; }
+.question__a { font-size: var(--text-lg); line-height: 1.5; color: var(--color-on-field-2); max-width: 44ch; }
+
+/* TCC: the question on the left, its answer set large on the right */
+.tcc { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: end; }
+.tcc .split { grid-column: 1 / span 6; }
+.tcc__answer { grid-column: 7 / -1; display: grid; gap: var(--space-md); font-size: clamp(1.375rem, 0.8vw + 1rem, 1.75rem); line-height: 1.4; color: var(--color-ink); }
+.tcc__answer p { max-width: 30ch; }
+
+/* split heads: a small sans lead-in over the serif, the hero's move at section size */
+.split { display: grid; gap: var(--space-xs); font-weight: 400; }
+.split__pre, .lead-in { font-family: var(--font-body); font-size: var(--text-xl); font-weight: 400; line-height: 1.25; letter-spacing: 0; }
+.split__word { font-family: var(--font-display); font-size: clamp(3rem, 6vw + 1rem, 6.5rem); line-height: 0.95; letter-spacing: -0.03em; }
+.split__name { font-family: var(--font-display); font-size: var(--text-section); line-height: 1.02; letter-spacing: var(--tracking-display); max-width: 16ch; }
+
+/* about */
+.about { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
+.about .split { grid-column: 1 / span 6; }
+.portrait__stand { font-family: var(--font-display); font-size: clamp(12rem, 22vw, 20rem); line-height: 1; color: var(--color-on-field); }
+.facts { grid-column: 7 / -1; display: grid; gap: var(--space-md); margin: 0; }
+.facts > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: var(--space-md); padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; color: var(--color-ink-2); }
+
+/* questions before the first contact: an accordion of her own questions, each in a soft well */
+.faq { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
+.faq__head { grid-column: 1 / span 4; position: sticky; top: var(--space-2xl); }
+.faq__list { grid-column: 6 / -1; display: grid; gap: var(--space-xs); }
+.faq__item { border-radius: var(--radius-card); background: var(--color-paper-3); transition: background-color var(--dur-short) var(--ease-out); }
+.faq__item[open] { background: var(--color-paper-2); }
+.faq__item summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); min-height: 64px; padding: var(--space-md) var(--space-lg); font-family: var(--font-display); font-size: var(--text-title); line-height: 1.2; border-radius: var(--radius-card); cursor: pointer; list-style: none; transition: color var(--dur-short) var(--ease-out); }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; flex-shrink: 0; font-family: var(--font-body); font-size: var(--text-xl); line-height: 1; color: var(--color-accent); transition: transform var(--dur-short) var(--ease-in-out); }
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item summary:hover { color: var(--color-accent); }
+.faq__item summary:active { color: var(--color-ink-2); }
+.faq__item summary:focus-visible { outline-offset: -2px; }
+.faq__item p { padding: 0 var(--space-lg) var(--space-lg); color: var(--color-ink-2); max-width: 60ch; }
+.faq__item:not([open]) > p { display: none; }
+
+/* close */
+.close { margin-top: var(--section-gap-l); }
+.close__inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: end; }
+.close__title { grid-column: 1 / span 8; font-size: var(--text-display-s); font-weight: 400; line-height: 1.02; letter-spacing: var(--tracking-display); max-width: 16ch; color: var(--color-on-field); }
+.close__actions { grid-column: 9 / -1; display: grid; justify-items: start; gap: var(--space-md); }
+.link-on-field { color: var(--color-on-field-2); text-decoration-color: var(--color-field-rule); transition: color var(--dur-short) var(--ease-out), text-decoration-color var(--dur-short) var(--ease-out); }
+.link-on-field:hover { color: var(--color-on-field); text-decoration-color: currentColor; }
+.link-on-field:active { color: var(--color-on-field-2); }
+
+/* footer */
+.footer { padding-block: var(--space-3xl) var(--space-2xl); }
+.footer__brand { display: flex; align-items: center; gap: var(--space-lg); }
+.footer__monogram { width: clamp(56px, 6vw, 88px); height: auto; aspect-ratio: 4 / 5; flex-shrink: 0; }
+.footer__mark { font-family: var(--font-outlier); font-size: clamp(3.5rem, 7vw, 7rem); line-height: 1; color: var(--color-ink); }
+.footer__cols { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); font-size: var(--text-sm); line-height: 1.6; color: var(--color-ink-2); }
+.footer__cols > :nth-child(1) { grid-column: 1 / span 4; }
+.footer__cols > :nth-child(2) { grid-column: 5 / span 3; }
+.footer__care { grid-column: 9 / -1; }
+.footer a { color: var(--color-ink); transition: color var(--dur-short) var(--ease-out); }
+.footer a:hover { color: var(--color-accent); }
+
+@media (max-width: 60rem) {
+  .hero__text { grid-column: 1 / -1; row-gap: var(--space-xl); }
+  .hero__photo, .hero__fade { left: 0; bottom: auto; height: 64svh; }
+  .hero__photo > img { inset: 0; width: 100%; aspect-ratio: auto; object-position: 50% 15%; -webkit-mask-image: none; mask-image: none; }
+  .hero__fade, .hero__photo:has(> img) + .hero__fade { background: linear-gradient(to bottom, var(--color-paper) 0%, transparent 18%, transparent 52%, var(--color-paper) 92%); }
+  .hero__inner { min-height: 0; padding-top: calc(64svh - var(--space-3xl)); align-content: start; }
+  .question, .question:nth-child(even) { grid-column: 1 / -1; }
+  .tcc .split, .tcc__answer, .about .split, .facts, .close__title, .close__actions { grid-column: 1 / -1; }
+  .faq__head, .faq__list { grid-column: 1 / -1; }
+  .faq__head { position: static; }
+  .footer__cols > :nth-child(n) { grid-column: 1 / -1; }
+}
+@media (max-width: 40rem) {
+  .facts > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+  .logo__name { font-size: 1.75rem; }
+  .logo__mark { width: 32px; height: 40px; }
+  .hero__word { font-size: 19vw; }
+  .faq__item summary { padding-inline: var(--space-md); }
+  .faq__item p { padding-inline: var(--space-md); }
+}
