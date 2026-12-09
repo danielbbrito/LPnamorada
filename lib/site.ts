@@ -15,9 +15,18 @@ export const site = {
   foto: "/foto_hero.jpeg",
   // Usuário do Instagram, sem @. Confirmar.
   instagram: "psi.anaclaranobrega",
+  // Carrossel "Minha trajetória". Coloque cada foto em public/trajetoria/ e escreva o caminho.
+  // legenda: o que a foto mostra. Ex.: "Formatura em Psicologia na PUC Goiás, com mérito Magna Cum Laude".
+  // alt: descrição da imagem para leitores de tela. Ex.: "Ana Clara de beca, segurando o diploma".
+  // Foto vazia mostra um espaço reservado; legenda vazia mostra uma lacuna a preencher.
+  // Para mais fotos, é só acrescentar itens.
+  trajetoria: [
+    { foto: "/trajetoria/foto_merito.jpeg", alt: "", legenda: "Formada com Mérito Acadêmico Magna Cum Laude" },
+    { foto: "/trajetoria/foto_tcc.jpeg", alt: "", legenda: "TCC defendido e aprovado com nota máxima" },
+  ],
 };
 
-const mensagem = "Olá, Ana Clara! Vi seu site e gostaria de agendar uma primeira conversa.";
+const mensagem = "Olá, Ana Clara! Estou procurando acompanhamento psicológico e gostaria de conversar com você para entender melhor como funcionam seus atendimentos \u{1F90D}";
 
 export const whatsappHref = site.whatsapp
   ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(mensagem)}`

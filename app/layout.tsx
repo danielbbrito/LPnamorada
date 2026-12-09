@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Allura, Figtree, Gloock } from "next/font/google";
+import { Belleza, Manrope } from "next/font/google";
 import "./globals.css";
 
-const gloock = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-gloock", display: "swap" });
-const figtree = Figtree({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-figtree", display: "swap" });
-const allura = Allura({ subsets: ["latin"], weight: "400", variable: "--font-allura", display: "swap" });
+// The portfolio sets titles in Belleza and text in Telegraf. Telegraf needs a paid web licence, so Manrope stands in for it.
+const belleza = Belleza({ subsets: ["latin"], weight: "400", variable: "--font-belleza", display: "swap" });
+const manrope = Manrope({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-manrope", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Ana Clara Nóbrega, psicóloga | Comportamento alimentar e TCC",
+  title: "Ana Clara Nóbrega, psicóloga | Comportamento alimentar e Terapia Cognitivo-Comportamental",
   icons: { icon: "/marca/icon.svg" },
   description:
     "Psicóloga em comportamento alimentar e Terapia Cognitivo-Comportamental. Atendimento online com Ana Clara de Azevedo Nóbrega.",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${gloock.variable} ${figtree.variable} ${allura.variable}`}>
+    <html lang="pt-BR" className={`${belleza.variable} ${manrope.variable}`}>
       <body>{children}</body>
     </html>
   );

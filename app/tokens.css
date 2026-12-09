@@ -8,14 +8,14 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1360px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  /* ipê yellow (#f9f6bc, the client's colour) carries the surface; bordeaux is ink and the second field; ipê gold marks */
-  --color-paper: oklch(96.2% 0.074 105); --color-paper-2: oklch(93.5% 0.085 100); --color-paper-3: oklch(90% 0.095 95);
-  --color-ink: oklch(29% 0.075 12); --color-ink-2: oklch(38% 0.08 12); --color-muted: oklch(46% 0.07 14);
-  --color-rule: oklch(80% 0.085 88);
-  --color-field: oklch(31% 0.095 12); --color-field-2: oklch(36% 0.1 12); --color-on-field: oklch(96.2% 0.074 105); --color-on-field-2: oklch(88% 0.08 92); --color-field-rule: oklch(46% 0.09 14);
-  --color-gold: oklch(82% 0.13 90); --color-gold-deep: oklch(75% 0.14 86);
-  --color-accent: oklch(44% 0.13 10); --color-accent-ink: oklch(96.2% 0.074 105); --color-focus: oklch(48% 0.18 10); --color-focus-on-field: oklch(84% 0.16 88);
-  --font-display: var(--font-gloock), "Gloock", Georgia, ui-serif, serif; --font-body: var(--font-figtree), "Figtree", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-allura), "Allura", cursive;
-  --radius-card: 6px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
-  --tracking-display: -0.025em;
+  /* the client's portfolio palette: beige page (#fbf9f5), butter cards (#fdf7e6), gold as the main colour (#d6b97a, titles #be9e52), brown text (#3e3a33) */
+  --color-paper: oklch(98.3% 0.006 84.6); --color-paper-2: oklch(97.6% 0.023 90.7); --color-paper-3: oklch(94.8% 0.04 88);
+  --color-ink: oklch(34% 0.018 76); --color-ink-2: oklch(42% 0.02 76); --color-muted: oklch(49% 0.022 78);
+  --color-rule: oklch(85% 0.05 86);
+  --color-field: oklch(79.7% 0.088 85.8); --color-field-2: oklch(75.5% 0.095 86); --color-on-field: oklch(30% 0.02 76); --color-on-field-2: oklch(36% 0.03 78); --color-field-rule: oklch(66% 0.08 84);
+  --color-gold: oklch(79.7% 0.088 85.8); --color-gold-deep: oklch(71.2% 0.102 86.8);
+  --color-accent: oklch(47% 0.085 78); --color-accent-ink: oklch(98.3% 0.006 84.6); --color-focus: oklch(52% 0.12 80); --color-focus-on-field: oklch(30% 0.02 76);
+  --font-display: var(--font-belleza), "Belleza", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 6px; --radius-media: 20px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.01em;
 }

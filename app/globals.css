@@ -1,12 +1,12 @@
-/* Hallmark · shape: question-led, her feed's question as the hero, the paper switching between ipê yellow and bordeaux · genre: editorial · theme: custom · job: book · idea: "The page talks like her posts: a small sans lead-in over her serif set huge on ipê yellow, every claim answered in plain words." · vibe: "ipê amarelo, calm, direct, warm, Goiânia"
- * paper: oklch(96.2% 0.074 105) · accent: oklch(44% 0.13 10) bordeaux, gold oklch(75% 0.14 86) on the logo arch · display: Gloock · body: Figtree · outlier: Allura (wordmark only) · hero: Settled split, her portrait full-height on the right half bleeding off the edge and fading into the yellow on its left and top (the client's reference site), the question split like her post on the left, the lead-in small in Figtree over "sentindo?" at poster scale in Gloock, her name in Allura signing the sentence, both with the action under it · nav: logo left (gold arch monogram, "ac" in bordeaux Gloock, her name in Allura over "Psicóloga"), one quiet text action right, no rule · footer: a mast, the arch monogram beside her name in script over three short columns and the crisis line · imagery: one portrait slot (client's photo to come), type stand-in · signature: "O que você anda sentindo?", the last word at poster scale under its small sans lead-in, the typography of her own post
- * axes: light/high-contrast-serif/warm · posture: committed (yellow paper carries the page, bordeaux the second field, gold as the mark; the client asked for yellow, golden and wine, no green) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · shape: name-led, her name and portrait as the hero, the paper switching between beige and the client's gold · genre: editorial · theme: custom · job: book · idea: "The page talks like her posts: a small sans lead-in over her portfolio titling set huge on ipê yellow, every claim answered in plain words." · vibe: "ipê amarelo, calm, direct, warm, Goiânia"
+ * paper: oklch(98.3% 0.006 84.6) beige · accent: oklch(47% 0.085 78) gold-brown for links, gold oklch(79.7% 0.088 85.8) for bands and button · display: Belleza (the portfolio's titles) · body: Manrope (stand-in for the portfolio's Telegraf, which needs a paid web licence) · hero: Settled split, her portrait full-height on the right half bleeding off the edge and fading into the yellow on its left and top (the client's reference site), her name on the left at poster scale in Belleza, as on the portfolio, one sentence saying who she is and the action under it · nav: no logo (owner removed it), one quiet text action right, no rule · footer: a mast, her name in Belleza over three short columns and the crisis line · imagery: one portrait slot (client's photo to come), type stand-in · signature: her name set huge in Belleza beside her portrait fading into the beige
+ * axes: light/humanist-sans/warm · posture: committed (beige paper, the client's portfolio gold carries the bands and the button, butter on the FAQ wells, brown ink) · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, the TCC section was a stock step list; owner cut it, the section is now her question and its one-line answer */
 /* Hallmark · hero-review: fix · 5 findings · 4 resolved (type split like her post, lede answers the question, phone poster fills, empty upper right taken by the word) · 1 open on the owner (WhatsApp number) */
-/* Hallmark · finish-review: subagent · fix · 7 findings · 7 resolved (accordion opened into visible answers, sessions well merged into them, TCC led by "o que muda?", heads rewritten as her questions, green band head now a lead-in, slot stand-in a question mark not her name, close falls back to Instagram until the WhatsApp number exists) · gap: none */
-/* Hallmark · waive 81 · the hero retrato slot holds a Gloock question mark on bordeaux until her portrait arrives (site.foto) · the client is sending her own photo and a stranger's face from the library would pose as the psychologist */
-/* Hallmark · waive 78 · the questions band opens with a 25px Figtree lead-in over 48px-plus Gloock questions · the split of her own post, asked for by the finish review so heads stop competing with their questions */
-/* Hallmark · answered F4 · one button recipe, inverted on the bordeaux close band where the ink fill would vanish into the field */
+/* Hallmark · finish-review: subagent · fix · 7 findings · 7 resolved (accordion opened into visible answers, sessions well merged into them, the middle section now the benefits of therapy, led by her question, heads rewritten as her questions, green band head now a lead-in, slot stand-in a question mark not her name, close falls back to Instagram until the WhatsApp number exists) · gap: none */
+/* Hallmark · waive 81 · the hero retrato slot (until site.foto) and the trajetória carousel slots (until site.trajetoria photos arrive) hold Belleza stand-ins · these are her own moments, and stock photos would pose as the psychologist's life */
+/* Hallmark · waive 78 · each split head opens with a 25px Manrope lead-in over its large Belleza word · the split of her own post, so the small line reads as the start of the question, not as a competing head */
+/* Hallmark · answered F4 · one button recipe, brown on the gold close band where a gold fill would vanish into the field */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -14,28 +14,19 @@
 .skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
 .skip:focus-visible { top: var(--space-md); }
 
-.nav { position: relative; z-index: var(--z-raised); display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 80px; }
-.logo { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-ink); text-decoration: none; }
-.logo__mark { width: 44px; height: 55px; flex-shrink: 0; }
-.monograma__arco { fill: var(--color-gold-deep); transition: fill var(--dur-short) var(--ease-out); }
-.monograma__letras { fill: var(--color-ink); }
-.logo:hover .monograma__arco { fill: var(--color-gold); }
-.logo:active .logo__mark { transform: translateY(1px); }
-.logo__type { display: grid; line-height: 1; }
-.logo__name { font-family: var(--font-outlier); font-size: 2.375rem; line-height: 1; white-space: nowrap; }
-.logo__role { margin-top: var(--space-2xs); padding-left: var(--space-2xs); font-size: var(--text-sm); font-weight: 600; line-height: 1.2; color: var(--color-ink-2); }
-.nav__action { font-weight: 600; color: var(--color-ink); white-space: nowrap; text-decoration-color: var(--color-rule); transition: text-decoration-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.nav { position: relative; z-index: var(--z-raised); display: flex; align-items: center; justify-content: flex-end; gap: var(--space-lg); min-height: 80px; }
+.nav__action { font-weight: 700; color: var(--color-ink); white-space: nowrap; text-decoration-color: var(--color-rule); transition: text-decoration-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
 .nav__action:hover { color: var(--color-accent); text-decoration-color: currentColor; }
 .nav__action:active { color: var(--color-ink-2); }
 
 /* controls */
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border: 1px solid var(--color-ink); border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper); font: 600 var(--text-md)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
-.btn:hover { background: var(--color-accent); border-color: var(--color-accent); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border: 1px solid var(--color-gold); border-radius: var(--radius-pill); background: var(--color-gold); color: var(--color-ink); font: 700 var(--text-md)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
-.btn--on-field { background: var(--color-on-field); border-color: var(--color-on-field); color: var(--color-field); }
-.btn--on-field:hover { background: var(--color-paper-3); border-color: var(--color-paper-3); }
+.btn--on-field { background: var(--color-on-field); border-color: var(--color-on-field); color: var(--color-paper); }
+.btn--on-field:hover { background: var(--color-paper); border-color: var(--color-paper); color: var(--color-ink); }
 .btn--on-field:focus-visible { outline-color: var(--color-focus-on-field); }
 
 .fill { padding: 0 0.25em; border: 1px dashed color-mix(in oklch, var(--color-muted) 70%, transparent); border-radius: 3px; color: var(--color-muted); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
@@ -45,10 +36,7 @@
 /* hero */
 .hero { position: relative; isolation: isolate; margin-top: -80px; }
 .hero__inner { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-content: center; min-height: min(100svh, 980px); padding-block: calc(80px + var(--space-xl)) var(--space-2xl); }
-.hero__text { grid-column: 1 / span 6; display: grid; row-gap: var(--space-2xl); }
-.hero__title { display: grid; gap: var(--space-sm); font-weight: 400; color: var(--color-ink); }
-.hero__pre { font-family: var(--font-body); font-size: clamp(1.5rem, 1.4vw + 1rem, 2.5rem); line-height: 1.2; letter-spacing: -0.01em; }
-.hero__word { font-family: var(--font-display); font-size: clamp(4.25rem, 8.5vw + 0.5rem, 9.5rem); line-height: 0.92; letter-spacing: -0.035em; margin-left: -0.04em; }
+.hero__text { grid-column: 1 / span 6; display: grid; row-gap: var(--space-xl); }
 .hero__foot { display: grid; justify-items: start; gap: var(--space-lg); }
 /* the portrait bleeds off the right edge and melts into the yellow on its left and top, as on the site she pointed to */
 .hero__photo { position: absolute; top: 0; right: 0; bottom: 0; left: 48%; z-index: 0; margin: 0; background: var(--color-field); color: var(--color-on-field); display: grid; place-items: center; }
@@ -56,8 +44,8 @@
 .hero__photo:has(> img) + .hero__fade { background: linear-gradient(to bottom, var(--color-paper) 0%, transparent 22%); }
 .hero__photo > img { inset: 0 0 0 auto; width: auto; height: 100%; max-width: none; aspect-ratio: 1024 / 1535; object-position: 50% 0%; -webkit-mask-image: linear-gradient(to right, transparent 0%, var(--color-ink) 38%); mask-image: linear-gradient(to right, transparent 0%, var(--color-ink) 38%); }
 .hero__fade { position: absolute; top: 0; right: 0; bottom: 0; left: 48%; z-index: 1; pointer-events: none; background: linear-gradient(to right, var(--color-paper) 0%, transparent 42%), linear-gradient(to bottom, var(--color-paper) 0%, transparent 22%); }
-.hero__name { display: block; margin-bottom: var(--space-sm); font-family: var(--font-outlier); font-size: clamp(3rem, 2.8vw + 1.25rem, 4.75rem); line-height: 1.1; color: var(--color-ink); white-space: nowrap; }
-.hero__lede { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 30ch; }
+.hero__name { display: grid; font-family: var(--font-display); font-weight: 400; font-size: clamp(3.5rem, 5.5vw + 1rem, 7.5rem); line-height: 1; letter-spacing: var(--tracking-display); color: var(--color-ink); margin-left: -0.04em; }
+.hero__lede { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 38ch; }
 
 /* bands */
 .band { margin-top: var(--section-gap); }
@@ -66,40 +54,55 @@
 .band--well { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
 .hero + .band { margin-top: 0; }
 
-/* the questions people bring */
-.questions { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); margin: var(--space-3xl) 0 0; padding: 0; list-style: none; }
-.question { grid-column: 1 / span 8; display: grid; gap: var(--space-sm); }
-.question:nth-child(even) { grid-column: 5 / span 8; }
-.question__q { font-family: var(--font-display); font-size: clamp(2rem, 2.6vw + 1rem, 3.5rem); line-height: 1.04; letter-spacing: var(--tracking-display); color: var(--color-on-field); text-wrap: balance; }
-.question__a { font-size: var(--text-lg); line-height: 1.5; color: var(--color-on-field-2); max-width: 44ch; }
 
-/* TCC: the question on the left, its answer set large on the right */
-.tcc { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: end; }
-.tcc .split { grid-column: 1 / span 6; }
-.tcc__answer { grid-column: 7 / -1; display: grid; gap: var(--space-md); font-size: clamp(1.375rem, 0.8vw + 1rem, 1.75rem); line-height: 1.4; color: var(--color-ink); }
-.tcc__answer p { max-width: 30ch; }
+/* benefits: the question, a line of context under it, then what therapy can open, numbered, in two columns */
+.benefits { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: end; }
+.benefits .split { grid-column: 1 / span 6; }
+.benefits__intro, .trajetoria__intro { grid-column: 1 / span 6; margin-top: calc(-1 * var(--space-md)); font-size: var(--text-lg); line-height: 1.5; color: var(--color-ink-2); max-width: 36ch; }
+.benefits__list { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-2xl); margin: var(--space-xl) 0 0; padding: 0; list-style: none; counter-reset: beneficio; }
+.benefit { display: grid; grid-template-columns: var(--space-3xl) minmax(0, 1fr); align-content: start; column-gap: var(--space-lg); row-gap: var(--space-sm); padding-top: var(--space-lg); border-top: 1px solid var(--color-field); counter-increment: beneficio; }
+.benefit::before { content: counter(beneficio); grid-row: 1 / span 2; font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1; color: var(--color-accent); font-variant-numeric: lining-nums; }
+.benefit__t { font-size: clamp(1.625rem, 1.2vw + 1rem, 2.25rem); font-weight: 400; line-height: 1.12; letter-spacing: var(--tracking-display); color: var(--color-ink); }
+.benefit p { margin: 0; color: var(--color-ink-2); max-width: 44ch; }
+
+/* her path: the split head on the left, a carousel of moments on the right, one photo at a time with its caption under it (the client's reference site) */
+.trajetoria { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto 1fr; column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
+.trajetoria .split { grid-column: 1 / span 6; }
+.trajetoria .trajetoria__intro { grid-column: 1 / span 5; }
+/* a portrait frame that scales with the page width, like the reference site; the photo always shows whole */
+.carrossel { --foto-h: calc(100cqw * 4 / 3); grid-column: 8 / -1; grid-row: 1 / span 3; position: relative; container-type: inline-size; }
+.carrossel__trilho { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: var(--radius-media); }
+.carrossel__trilho::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+.slide__fig { margin: 0; overflow: hidden; border: 1px solid var(--color-rule); border-radius: var(--radius-media); background: var(--color-paper-2); }
+.slide__foto { height: var(--foto-h); background: var(--color-paper-2); }
+.slide__foto > .slide__img { z-index: 2; object-fit: cover; object-position: 50% 25%; }
+.slide__stand { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-display); font-size: clamp(2.5rem, 5vw + 1rem, 5rem); color: var(--color-muted); }
+.slide__legenda { padding: var(--space-md) var(--space-lg); text-align: center; color: var(--color-ink-2); }
+.carrossel__seta { position: absolute; top: calc(var(--foto-h) / 2); z-index: 2; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--color-rule); border-radius: var(--radius-pill); background: var(--color-paper); color: var(--color-ink); cursor: pointer; transform: translateY(-50%); transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.carrossel__seta--anterior { left: var(--space-md); }
+.carrossel__seta--proxima { right: var(--space-md); }
+.carrossel__seta:hover { background: var(--color-gold); border-color: var(--color-gold); }
+.carrossel__seta:active { background: var(--color-gold-deep); }
+.carrossel__pontos { display: flex; justify-content: center; gap: var(--space-2xs); margin-top: var(--space-sm); }
+.carrossel__ponto { position: relative; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.carrossel__ponto::before { content: ""; position: absolute; inset: 8px; border-radius: var(--radius-pill); background: var(--color-rule); transition: background-color var(--dur-short) var(--ease-out); }
+.carrossel__ponto:hover::before { background: var(--color-gold-deep); }
+.carrossel__ponto[aria-current="true"]::before { background: var(--color-accent); }
 
 /* split heads: a small sans lead-in over the serif, the hero's move at section size */
 .split { display: grid; gap: var(--space-xs); font-weight: 400; }
-.split__pre, .lead-in { font-family: var(--font-body); font-size: var(--text-xl); font-weight: 400; line-height: 1.25; letter-spacing: 0; }
-.split__word { font-family: var(--font-display); font-size: clamp(3rem, 6vw + 1rem, 6.5rem); line-height: 0.95; letter-spacing: -0.03em; }
-.split__name { font-family: var(--font-display); font-size: var(--text-section); line-height: 1.02; letter-spacing: var(--tracking-display); max-width: 16ch; }
+.split__pre { font-family: var(--font-body); font-size: var(--text-xl); font-weight: 400; line-height: 1.25; letter-spacing: 0; }
+.split__word { font-family: var(--font-display); font-size: clamp(3rem, 6vw + 1rem, 6.5rem); line-height: 0.95; letter-spacing: var(--tracking-display); }
 
-/* about */
-.about { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
-.about .split { grid-column: 1 / span 6; }
 .portrait__stand { font-family: var(--font-display); font-size: clamp(12rem, 22vw, 20rem); line-height: 1; color: var(--color-on-field); }
-.facts { grid-column: 7 / -1; display: grid; gap: var(--space-md); margin: 0; }
-.facts > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: var(--space-md); padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
-.facts dt { font-weight: 600; }
-.facts dd { margin: 0; color: var(--color-ink-2); }
 
 /* questions before the first contact: an accordion of her own questions, each in a soft well */
 .faq { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-xl); align-items: start; }
 .faq__head { grid-column: 1 / span 4; position: sticky; top: var(--space-2xl); }
 .faq__list { grid-column: 6 / -1; display: grid; gap: var(--space-xs); }
-.faq__item { border-radius: var(--radius-card); background: var(--color-paper-3); transition: background-color var(--dur-short) var(--ease-out); }
-.faq__item[open] { background: var(--color-paper-2); }
+.faq__item { border: 1px solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-paper-2); transition: background-color var(--dur-short) var(--ease-out); }
+.faq__item[open] { background: var(--color-paper-3); }
 .faq__item summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-lg); min-height: 64px; padding: var(--space-md) var(--space-lg); font-family: var(--font-display); font-size: var(--text-title); line-height: 1.2; border-radius: var(--radius-card); cursor: pointer; list-style: none; transition: color var(--dur-short) var(--ease-out); }
 .faq__item summary::-webkit-details-marker { display: none; }
 .faq__item summary::after { content: "+"; flex-shrink: 0; font-family: var(--font-body); font-size: var(--text-xl); line-height: 1; color: var(--color-accent); transition: transform var(--dur-short) var(--ease-in-out); }
@@ -121,9 +124,7 @@
 
 /* footer */
 .footer { padding-block: var(--space-3xl) var(--space-2xl); }
-.footer__brand { display: flex; align-items: center; gap: var(--space-lg); }
-.footer__monogram { width: clamp(56px, 6vw, 88px); height: auto; aspect-ratio: 4 / 5; flex-shrink: 0; }
-.footer__mark { font-family: var(--font-outlier); font-size: clamp(3.5rem, 7vw, 7rem); line-height: 1; color: var(--color-ink); }
+.footer__mark { margin: 0; font-family: var(--font-display); letter-spacing: var(--tracking-display); font-size: clamp(3.5rem, 7vw, 7rem); line-height: 1; color: var(--color-ink); }
 .footer__cols { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); font-size: var(--text-sm); line-height: 1.6; color: var(--color-ink-2); }
 .footer__cols > :nth-child(1) { grid-column: 1 / span 4; }
 .footer__cols > :nth-child(2) { grid-column: 5 / span 3; }
@@ -137,17 +138,17 @@
   .hero__photo > img { inset: 0; width: 100%; aspect-ratio: auto; object-position: 50% 15%; -webkit-mask-image: none; mask-image: none; }
   .hero__fade, .hero__photo:has(> img) + .hero__fade { background: linear-gradient(to bottom, var(--color-paper) 0%, transparent 18%, transparent 52%, var(--color-paper) 92%); }
   .hero__inner { min-height: 0; padding-top: calc(64svh - var(--space-3xl)); align-content: start; }
-  .question, .question:nth-child(even) { grid-column: 1 / -1; }
-  .tcc .split, .tcc__answer, .about .split, .facts, .close__title, .close__actions { grid-column: 1 / -1; }
+  .benefits .split, .benefits__intro, .benefits__list, .trajetoria .split, .trajetoria .trajetoria__intro, .close__title, .close__actions { grid-column: 1 / -1; }
   .faq__head, .faq__list { grid-column: 1 / -1; }
   .faq__head { position: static; }
+  .carrossel { grid-column: 1 / -1; grid-row: auto; width: min(100%, 30rem); }
+  .trajetoria { grid-template-rows: none; }
+  .slide__legenda { padding-inline: var(--space-md); }
+  .benefits__list { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .benefit { grid-template-columns: var(--space-xl) minmax(0, 1fr); column-gap: var(--space-md); }
   .footer__cols > :nth-child(n) { grid-column: 1 / -1; }
 }
 @media (max-width: 40rem) {
-  .facts > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
-  .logo__name { font-size: 1.75rem; }
-  .logo__mark { width: 32px; height: 40px; }
-  .hero__word { font-size: 19vw; }
   .faq__item summary { padding-inline: var(--space-md); }
   .faq__item p { padding-inline: var(--space-md); }
 }
