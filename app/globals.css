@@ -1,12 +1,12 @@
-/* Hallmark · shape: question-led, her feed's question as the hero, the paper switching between ipê yellow and leaf green · genre: editorial · theme: custom · job: book · idea: "The page talks like her posts: a small sans lead-in over her serif set huge on ipê yellow, every claim answered in plain words." · vibe: "ipê amarelo, calm, direct, warm, Goiânia"
- * paper: oklch(96.2% 0.074 105) · accent: oklch(42% 0.11 152) · display: Gloock · body: Figtree · outlier: Allura (wordmark only) · hero: Settled split, her portrait full-height on the right half bleeding off the edge and fading into the yellow on its left and top (the client's reference site), the question split like her post on the left, the lead-in small in Figtree over "sentindo?" at poster scale in Gloock, her name in Allura signing the sentence, both with the action under it · nav: logo left (arch monogram "ac" in Gloock, her name in Allura over "Psicóloga"), one quiet text action right, no rule · footer: a mast, the arch monogram beside her name in script over three short columns and the crisis line · imagery: one portrait slot (client's photo to come), type stand-in · signature: "O que você anda sentindo?", the last word at poster scale under its small sans lead-in, the typography of her own post
- * axes: light/high-contrast-serif/chromatic-green · posture: committed (yellow paper carries the page, leaf green the second field) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · shape: question-led, her feed's question as the hero, the paper switching between ipê yellow and bordeaux · genre: editorial · theme: custom · job: book · idea: "The page talks like her posts: a small sans lead-in over her serif set huge on ipê yellow, every claim answered in plain words." · vibe: "ipê amarelo, calm, direct, warm, Goiânia"
+ * paper: oklch(96.2% 0.074 105) · accent: oklch(44% 0.13 10) bordeaux, gold oklch(75% 0.14 86) on the logo arch · display: Gloock · body: Figtree · outlier: Allura (wordmark only) · hero: Settled split, her portrait full-height on the right half bleeding off the edge and fading into the yellow on its left and top (the client's reference site), the question split like her post on the left, the lead-in small in Figtree over "sentindo?" at poster scale in Gloock, her name in Allura signing the sentence, both with the action under it · nav: logo left (gold arch monogram, "ac" in bordeaux Gloock, her name in Allura over "Psicóloga"), one quiet text action right, no rule · footer: a mast, the arch monogram beside her name in script over three short columns and the crisis line · imagery: one portrait slot (client's photo to come), type stand-in · signature: "O que você anda sentindo?", the last word at poster scale under its small sans lead-in, the typography of her own post
+ * axes: light/high-contrast-serif/warm · posture: committed (yellow paper carries the page, bordeaux the second field, gold as the mark; the client asked for yellow, golden and wine, no green) · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, the TCC section was a stock step list; owner cut it, the section is now her question and its one-line answer */
 /* Hallmark · hero-review: fix · 5 findings · 4 resolved (type split like her post, lede answers the question, phone poster fills, empty upper right taken by the word) · 1 open on the owner (WhatsApp number) */
 /* Hallmark · finish-review: subagent · fix · 7 findings · 7 resolved (accordion opened into visible answers, sessions well merged into them, TCC led by "o que muda?", heads rewritten as her questions, green band head now a lead-in, slot stand-in a question mark not her name, close falls back to Instagram until the WhatsApp number exists) · gap: none */
-/* Hallmark · waive 81 · the hero retrato slot holds a Gloock question mark on leaf green until her portrait arrives (site.foto) · the client is sending her own photo and a stranger's face from the library would pose as the psychologist */
+/* Hallmark · waive 81 · the hero retrato slot holds a Gloock question mark on bordeaux until her portrait arrives (site.foto) · the client is sending her own photo and a stranger's face from the library would pose as the psychologist */
 /* Hallmark · waive 78 · the questions band opens with a 25px Figtree lead-in over 48px-plus Gloock questions · the split of her own post, asked for by the finish review so heads stop competing with their questions */
-/* Hallmark · answered F4 · one button recipe, inverted on the leaf-green close band where the ink fill would vanish into the field */
+/* Hallmark · answered F4 · one button recipe, inverted on the bordeaux close band where the ink fill would vanish into the field */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -17,9 +17,9 @@
 .nav { position: relative; z-index: var(--z-raised); display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); min-height: 80px; }
 .logo { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-ink); text-decoration: none; }
 .logo__mark { width: 44px; height: 55px; flex-shrink: 0; }
-.monograma__arco { fill: var(--color-ink); transition: fill var(--dur-short) var(--ease-out); }
-.monograma__letras { fill: var(--color-paper); }
-.logo:hover .monograma__arco { fill: var(--color-accent); }
+.monograma__arco { fill: var(--color-gold-deep); transition: fill var(--dur-short) var(--ease-out); }
+.monograma__letras { fill: var(--color-ink); }
+.logo:hover .monograma__arco { fill: var(--color-gold); }
 .logo:active .logo__mark { transform: translateY(1px); }
 .logo__type { display: grid; line-height: 1; }
 .logo__name { font-family: var(--font-outlier); font-size: 2.375rem; line-height: 1; white-space: nowrap; }
