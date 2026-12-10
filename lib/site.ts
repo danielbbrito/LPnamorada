@@ -1,35 +1,45 @@
-// Dados de contato e registro. Preencha os campos vazios: o site se ajusta sozinho.
+// Dados de contato, fotos e textos que mudam com o tempo. O resto do site se ajusta sozinho.
 export const site = {
   nome: "Ana Clara de Azevedo Nóbrega",
   nomeCurto: "Ana Clara Nóbrega",
   cidade: "Goiânia, GO",
-  // CRP da 9ª Região (Goiás). Ex.: "09/12345". Vazio mostra uma lacuna a preencher.
+  // CRP da 9ª Região (Goiás). Ex.: "09/12345". Preenchido, aparece no rodapé ao lado do nome.
+  // O Código de Ética do CFP exige o CRP em toda divulgação de serviços de psicologia.
   crp: "",
-  // Valor da sessão. Ex.: "R$ 180 por sessão". Vazio mostra uma lacuna a preencher.
-  valor: "",
-  // Duração de cada sessão. Ex.: "50 minutos". Vazio mostra uma lacuna a preencher.
-  duracao: "",
   // Somente números, com DDI e DDD. Ex.: "5562999999999".
   whatsapp: "5562999477002",
-  // Retrato: coloque o arquivo em public/ e escreva o caminho. Ex.: "/ana-clara.jpg" (vertical, 4:5).
-  foto: "/foto_hero.jpeg",
-  // Usuário do Instagram, sem @. Confirmar.
+  // Retrato do topo: arquivo em public/.
+  foto: "/retrato.jpg",
+  // Usuário do Instagram, sem @.
   instagram: "psi.anaclaranobrega",
   // Carrossel "Minha trajetória". Coloque cada foto em public/trajetoria/ e escreva o caminho.
-  // legenda: o que a foto mostra. Ex.: "Formatura em Psicologia na PUC Goiás, com mérito Magna Cum Laude".
-  // alt: descrição da imagem para leitores de tela. Ex.: "Ana Clara de beca, segurando o diploma".
-  // Foto vazia mostra um espaço reservado; legenda vazia mostra uma lacuna a preencher.
+  // alt: descrição da imagem para leitores de tela. legenda: o texto embaixo da foto.
+  // posicao: qual parte da foto fica visível no recorte (ex.: "center 25%" puxa para cima).
   // Para mais fotos, é só acrescentar itens.
   trajetoria: [
-    { foto: "/trajetoria/foto_merito.jpeg", alt: "", legenda: "Formada com Mérito Acadêmico Magna Cum Laude" },
-    { foto: "/trajetoria/foto_tcc.jpeg", alt: "", legenda: "TCC defendido e aprovado com nota máxima" },
+    {
+      foto: "/trajetoria/foto_merito.jpeg",
+      posicao: "center 25%",
+      alt: "Ana Clara com o certificado de Mérito Acadêmico Magna Cum Laude",
+      legenda: "Mérito Acadêmico Magna Cum Laude · PUC Goiás",
+    },
+    {
+      foto: "/trajetoria/foto_tcc.jpeg",
+      posicao: "center 40%",
+      alt: "Ana Clara após a defesa do TCC",
+      legenda: "TCC defendido e aprovado com nota máxima",
+    },
+    {
+      foto: "/trajetoria/foto_inspiretcc.jpg",
+      posicao: "center 30%",
+      alt: "Ana Clara com o certificado do curso InspireTCC",
+      legenda: "Curso InspireTCC: da teoria ao consultório · 24 horas",
+    },
   ],
 };
 
 const mensagem = "Olá, Ana Clara! Estou procurando acompanhamento psicológico e gostaria de conversar com você para entender melhor como funcionam seus atendimentos \u{1F90D}";
 
-export const whatsappHref = site.whatsapp
-  ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(mensagem)}`
-  : "#contato";
+export const whatsappHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(mensagem)}`;
 
-export const instagramHref = `https://www.instagram.com/${site.instagram}/`;
+export const instagramHref = `https://www.instagram.com/${site.instagram}`;
